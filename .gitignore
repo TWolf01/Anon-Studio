@@ -1,0 +1,9 @@
+node_modules
+dist
+# Large ONNX weights (downloaded on-demand resumably from Hugging Face in production;
+# keep small face/ & ocr/ models tracked so Face Detection + OCR work out of the box)
+public/models/onnx-community/
+public/models/tts/
+/*.traineddata
+.DS_Store
+*.local
